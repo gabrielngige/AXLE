@@ -1,6 +1,6 @@
 # Nexus Agency — Project Showcase
 
-A modern, responsive single-page application built with React and Vite that lets a creative agency display their portfolio and dynamically add new work.
+A modern, responsive single-page application built with React and Vite that lets a creative agency display their portfolio and dynamically add new work  by adding an image URL and URL link to the project.
 
 ## Features
 
