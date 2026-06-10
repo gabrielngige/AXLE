@@ -1,0 +1,14 @@
+[
+  {
+    "id": "43f537ce-bdf2-4c02-b699-0d695b276eef",
+    "name": "Alice",
+    "email": "alice@dev.io",
+    "created_at": "2026-06-10T11:25:46.520378"
+  },
+  {
+    "id": "087b4ee8-6c09-4866-9da2-2947ad337ff8",
+    "name": "Bob",
+    "email": "bob@dev.io",
+    "created_at": "2026-06-10T11:25:47.069948"
+  }
+]
